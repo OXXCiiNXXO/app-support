@@ -394,3 +394,164 @@ html[lang="zh-Hans"] .game-page h1,.game-page:lang(zh-Hans) h1{font-family:Meado
 .media-state{display:none}.media-enhanced .media-state{display:block}.media-enhanced .media-state[hidden],.media-enhanced.is-photo .media-state{display:none}
 
 .ranch-demo .scene-menu{grid-template-columns:repeat(3,1fr)}.arranged-story img{height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center}.arranged-story figcaption{position:static;border-radius:0;margin:0;padding:12px 16px;text-align:center;background:#f9f4df}
+
+/* CiiN Games. Only the studio and its policy documents use these styles. */
+.studio-site {
+  color-scheme: light;
+  --bg: #fbf9f3;
+  --text: #112c35;
+  --muted: #48606a;
+  --accent: #126366;
+  --accent-hover: #003e4a;
+  --gold: #ffda86;
+  --night: #0c2532;
+  --serif: Georgia, 'Times New Roman', 'Songti SC', 'STSong', serif;
+  --gutter: clamp(24px, 6.3vw, 108px);
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+.studio-site [hidden] { display:none !important }
+.studio-site a {color:inherit}
+.studio-site button {font:inherit; cursor:pointer; padding:0; border:0; background:none; color:inherit}
+.studio-site :is(a,button):focus-visible {outline:3px solid #19898e; outline-offset:5px}
+.studio-site :is(header,.cs-spot,.cs-footer,.cs-about) :is(a,button):focus-visible {outline-color:var(--gold)}
+.studio-site :is(h1,h2) {font-family:var(--serif); font-weight:normal; letter-spacing:-.043em; margin:0}
+.studio-site h2 {font-size:clamp(38px,4.2vw,62px); line-height:1.1}
+.studio-site:lang(zh) :is(h1,h2) {font-weight:600; letter-spacing:.012em}
+.studio-site:lang(zh) h2 {font-size:clamp(29px,3.2vw,46px)}
+.cs-limit {width:min(100% - 2 * var(--gutter), 1320px); margin-inline:auto}
+.cs-skip {position:absolute; z-index:5; top:-100px; left:20px; background:white; padding:8px 12px}
+.cs-skip:focus {top:12px}
+.cs-header {background:var(--night); color:white}
+.studio-front .cs-header {position:absolute; z-index:2; inset:0 0 auto; background:linear-gradient(#031726a6,transparent)}
+.cs-header nav,.cs-menu,.cs-language,.cs-brand,.cs-row,.cs-note,.cs-pager,.cs-numbers,.cs-action,.cs-filters,.cs-footer .cs-limit,.cs-footer .cs-limit div {display:flex;align-items:center}
+.cs-header nav {height:86px;justify-content:space-between}
+.cs-brand {gap:11px; font-weight:750; font-size:23px; letter-spacing:-.045em; white-space:nowrap}
+.cs-brand:hover,.cs-language:hover,.cs-game:hover,.cs-action:hover {text-decoration:none}
+.cs-menu {gap:clamp(22px,3vw,48px);font-weight:550;font-size:15px}
+.cs-menu a:hover {text-decoration:none;color:var(--gold)}
+.cs-language {border-left:1px solid #ffffff66; padding-left:26px;gap:8px}
+.cs-language svg {width:18px}
+.cs-spot {position:relative; color:#fffdf6; background:var(--night); isolation:isolate}
+.cs-feature {display:grid; isolation:isolate; align-items:end; position:relative; min-height:clamp(535px,45vw,755px);padding:135px 0 clamp(52px,5.1vw,82px)}
+.cs-feature img,.cs-feature::after {position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover;object-position:center 39%}
+.cs-feature::after {content:"";z-index:-1;background:linear-gradient(90deg,#03172c99,transparent 69%),linear-gradient(0deg,#041c31dc,transparent 70%)}
+.cs-clocktower::after {background:linear-gradient(0deg,rgba(2,19,34,.87),rgba(2,19,34,.22) 49%,transparent 79%),linear-gradient(30deg,rgba(2,19,34,.93),transparent 60%)}
+.cs-hero-text {max-width:min(720px,76%);position:relative}
+.cs-note {gap:11px;font-size:12px;font-weight:650;color:var(--gold);letter-spacing:.135em;text-transform:uppercase;margin-bottom:15px}
+.cs-note svg {width:15px;height:15px}
+.cs-note span {width:26px;height:1px;background:currentColor;opacity:.8}
+.cs-feature h1 {font-size:clamp(72px,7.5vw,113px);line-height:1.04;margin:0 0 18px -.04em}
+.studio-site:lang(zh) .cs-feature h1 {font-size:clamp(52px,5.6vw,85px);line-height:1.22}
+.cs-blurb {max-width:465px;font-size:clamp(17px,1.3vw,20px);line-height:1.55;color:#f2f7f9;text-wrap:pretty;margin:0 0 29px}
+.cs-action {width:fit-content;color:var(--night)!important;gap:9px;font-weight:675;background:var(--gold);padding:0 28px 0 24px;height:52px;border-radius:32px;font-size:16px}
+.cs-action:hover {background:#ffe8b5}
+.cs-position {position:absolute;inset:auto 0 clamp(52px,5.1vw,82px);pointer-events:none}
+.cs-pager {width:fit-content;margin-left:auto;gap:12px;pointer-events:auto}
+.cs-numbers {font-size:13px;font-variant-numeric:tabular-nums;gap:13px;margin-right:12px;font-weight:500;letter-spacing:.045em;color:#ffffffc9}
+.cs-numbers b {color:white;font-weight:650}
+.cs-numbers i {width:82px;height:2px;background:#fff5}
+.cs-numbers i::before {content:"";display:block;height:100%;background:var(--gold);transform-origin:left;transform:scaleX(var(--progress,.3333))}
+.cs-pager button {width:47px;height:47px;border:1px solid #ffffffa8;background:#061c345c;border-radius:50%;display:grid;place-items:center}
+.cs-pager button:hover {color:var(--night);background:var(--bg)}
+.cs-library {padding-block:clamp(45px,4.4vw,76px) clamp(64px,7vw,108px)}
+.cs-row {justify-content:space-between;margin-bottom:31px;gap:18px;flex-wrap:wrap}
+.cs-filters {gap:6px}
+.cs-filters button {line-height:1.1;min-height:40px;font-size:15px;font-weight:550;border-radius:24px;padding-inline:18px}
+.cs-filters button:hover {background:#edece4}
+.cs-filters button[aria-pressed=true] {background:var(--text);color:white}
+.cs-grid {display:grid;gap:42px clamp(20px,2vw,34px);grid-template-columns:repeat(3,minmax(0,1fr))}
+.cs-game {display:block}
+.cs-poster {overflow:hidden;border-radius:16px;background:#e6e4dc;aspect-ratio:16/9}
+.cs-poster img {width:100%;height:100%;display:block;object-fit:cover}
+.cs-game h3 {display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:clamp(20px,1.75vw,27px);letter-spacing:-.03em;margin:16px 0 6px;line-height:1.25}
+.studio-site:lang(zh) .cs-game h3 {letter-spacing:.01em}
+.cs-game h3 svg {flex-shrink:0}
+.cs-game p {font-size:15.5px;line-height:1.55;margin:0;color:var(--muted);text-wrap:pretty}
+.cs-game:hover h3 {color:var(--accent)}
+.cs-about,.cs-footer {background:var(--night);color:var(--bg)}
+.cs-split {display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(35px,8vw,120px);padding-block:clamp(55px,6vw,102px)}
+.cs-split h2 {margin:20px 0 22px;font-size:clamp(38px,3.9vw,58px)}
+.cs-split h2+p {color:#dce8ec;max-width:540px;line-height:1.72;margin:0}
+.cs-company {align-self:center;border-left:1px solid #ffffff38;padding-left:clamp(32px,5vw,85px);line-height:1.55}
+.cs-company h3 {font-size:14px;font-weight:550;color:#a9c1ca;margin-bottom:10px}
+.cs-company p {margin:0 0 5px}
+.cs-company h3:not(:first-child) {margin-top:26px}
+.cs-company a {display:inline-flex;align-items:center;gap:10px;color:var(--gold)}
+.cs-footer .cs-limit {justify-content:space-between;border-top:1px solid #ffffff38;padding-block:28px;flex-wrap:wrap;gap:20px;font-size:14px;color:#dce8ec}
+.cs-footer .cs-limit div {gap:24px;flex-wrap:wrap}
+.cs-footer a {display:flex;align-items:center;gap:4px}
+.cs-footer svg {width:15px}
+.cs-paper {max-width:750px;padding:58px 0 84px;line-height:1.7;overflow-wrap:anywhere}
+.cs-paper .cs-back {display:inline-flex;gap:8px;align-items:center;font-size:15px}
+.cs-paper a {color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+.cs-paper h1 {font-size:clamp(42px,6.1vw,78px);margin-top:34px}
+.cs-paper .cs-date {margin:16px 0 28px;color:var(--muted);font-size:14px}
+.cs-paper section {margin-top:34px;padding-top:27px;border-top:1px solid #cbd5d6}
+.studio-site .cs-paper h2 {font:650 clamp(20px,2.3vw,25px)/1.35 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;letter-spacing:0;margin-bottom:12px}
+@media (prefers-reduced-motion:no-preference) {
+  .cs-poster img,.cs-game svg,.cs-action,.cs-numbers i:before {transition:transform .3s ease}
+  .cs-game:hover img {transform:scale(1.045)}
+  .cs-game:hover svg {transform:translate(2px,-2px)}
+  .cs-action:hover {transform:translateY(-2px)}
+}
+@media (max-width:960px) {
+  .cs-feature {min-height:560px}
+  .cs-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}
+  .cs-numbers i {width:50px}
+  .cs-split {grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px) {
+  .studio-site {--gutter:5.3vw}
+  .cs-header nav {height:70px}
+  .cs-brand {font-size:20px;gap:7px}
+  .cs-brand svg {width:30px}
+  .cs-menu {gap:18px;font-size:14px}
+  .cs-language {padding-left:16px}
+  .cs-contact-nav {display:none}
+  .cs-feature {min-height:540px;padding:210px 0 36px}
+  .cs-feature img {object-position:67% 50%}
+  .cs-feature::after {background:linear-gradient(0deg,#051828f7 2%,#041e34a6 37%,#05193113 75%)}
+  .cs-hero-text {max-width:100%}
+  .cs-feature h1 {font-size:clamp(43px,10.5vw,69px);margin-bottom:13px}
+  .studio-site:lang(zh) .cs-feature h1 {font-size:clamp(34px,9vw,56px)}
+  .cs-note {font-size:10px;gap:9px;letter-spacing:.11em;margin-bottom:12px}
+  .cs-blurb {font-size:16px;line-height:1.5;margin-bottom:24px}
+  .cs-position {bottom:37px}
+  .cs-pager {gap:9px}
+  .cs-pager button {width:44px;height:44px}
+  .cs-action {height:46px;font-size:15px;padding:0 21px 0 17px}
+  .cs-row {display:block;margin-bottom:20px}
+  .cs-filters {margin-top:15px;gap:3px;flex-wrap:wrap}
+  .cs-filters button {padding:0 14px;font-size:14px}
+  .cs-library {padding:38px 0 52px}
+  .cs-split {display:block}
+  .cs-company {margin-top:27px;padding:26px 0 0;border-left:0;border-top:1px solid #ffffff38;font-size:16px}
+  .cs-footer .cs-limit {gap:14px;font-size:13px}
+  .cs-footer .cs-limit div {gap:18px}
+}
+@media (max-width:560px) {
+  .cs-grid {grid-template-columns:minmax(0,1fr);gap:30px}
+  .cs-header nav {height:65px}
+  .cs-menu {gap:13px;font-size:13px}
+  .cs-language {gap:5px;padding-left:12px}
+  .cs-language svg {width:16px}
+  .cs-feature {min-height:clamp(485px,64svh,590px)}
+  .cs-feature img {object-position:69% 50%}
+  .cs-feature.cs-clocktower img {object-position:71% 50%}
+  .cs-numbers {display:none}
+  .cs-filters button {font-size:13px;padding:0 12px}
+  .cs-poster {border-radius:13px}
+  .cs-game h3 {margin-top:13px;font-size:22px}
+  .cs-paper {padding:35px 0 50px}
+}
+@media (max-width:385px) {
+  .cs-menu {gap:10px}
+  .cs-language {padding-left:10px}
+  .cs-language svg {display:none}
+  .cs-brand {font-size:17px;gap:6px}
+  .cs-brand svg {width:26px}
+  .cs-filters button {font-size:12px;padding:0 9px}
+  .cs-footer .cs-limit div {gap:12px;font-size:12px}
+}
